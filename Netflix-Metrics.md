@@ -33,3 +33,16 @@ It was clear we needed to simplify the sign-up process and make it easier for cu
 - **Providing clarity:** Ensuring new members understand how the service works from the outset.
 
 
+**Proxy Metric Development and Results**
+
+The proxy metric we devised was **"the percentage of new members who add at least three titles to their queue during their first session."** Initially, the results were as follows:
+
+- At the start: **70%** of new members added at least three titles to their queue during their first session.
+
+After implementing a series of fast-paced experiments to improve this metric, we observed significant improvements:
+
+- By the end of the year: The percentage increased to **90%**.
+
+This metric served as an effective indicator of how well new members understood and engaged with the service immediately after signing up.
+
+

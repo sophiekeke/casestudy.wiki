@@ -12,7 +12,6 @@ Process to deep dive:
     * **Where** do customers get confused?
 Over time, we focused our efforts on new members as many potential customers at the top of the sign-up funnel provided a substantial business opportunity.
 
-2: **Focus group
-   * We talked to new members in one-on-one sessions and focus groups. 
-   * We asked a small group of customers to write a journal describing their weekly activity with Netflix. 
-   * Last, we looked at existing data for the new member sign-up flow, as well as their first few weeks with the service.
+2. **Focus group**
+    * We talked to new members in one-on-one sessions and focus groups.
+    * We asked a small group of customers to write a journal describing their weekly activity with Netflix.

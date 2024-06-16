@@ -48,3 +48,15 @@ After implementing a series of fast-paced experiments to improve this metric, we
 This metric served as an effective indicator of how well new members understood and engaged with the service immediately after signing up.
 
 
+
+**Improvements in Month-One Retention**
+
+Over the same period as the proxy metric implementation, we achieved the following results in retention:
+
+- Initial month-one retention rate was **88%**.
+- After our interventions, the month-one retention rate increased to **90%**.
+
+Both retention and our "simple" metric moved together, indicating a positive correlation. Despite this success, we chose not to conduct a large-scale A/B test. Our decision was based on confidence that the more straightforward experience inherently improved retention.
+
+
+

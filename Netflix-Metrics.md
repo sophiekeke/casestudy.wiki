@@ -15,3 +15,21 @@ Over time, we focused our efforts on new members as many potential customers at 
 2. **Focus group**
     * We talked to new members in one-on-one sessions and focus groups.
     * We asked a small group of customers to write a journal describing their weekly activity with Netflix.
+
+
+**Case Study: Confusion in the Sign-Up Process**
+
+One point of confusion among new members: our early DVD-by-mail service required customers to create an ordered list of movies that we would send to them. However, some issues emerged:
+
+- Some new members failed to add any videos to their Netflix “Queue.”
+- After choosing a plan and entering their credit card information, they asked, **"Now what?"**
+- The notion of adding at least three titles to their Queue confused many new members.
+
+**Resolution:**
+
+It was clear we needed to simplify the sign-up process and make it easier for customers to create a list of movies. Eventually, we executed a series of “day one” projects focused on:
+- **Eliminating steps:** Reducing the number of actions required to start using the service.
+- **Reducing cognitive overhead:** Making the process more intuitive and less demanding.
+- **Providing clarity:** Ensuring new members understand how the service works from the outset.
+
+

@@ -1,4 +1,8 @@
+https://gibsonbiddle.medium.com/intro-to-product-strategy-60bdf72b17e3
+Collection
+
 https://gibsonbiddle.medium.com/4-proxy-metrics-a82dd30ca810
+# 4 “Proxy Metrics”
 
 overall product quality
 Metrics: user retention

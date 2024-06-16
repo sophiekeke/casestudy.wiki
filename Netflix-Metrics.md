@@ -62,6 +62,7 @@ Both retention and our "simple" metric moved together, indicating a positive cor
 
 
 As you evaluate potential metrics, make sure the proxy:
+**The Right Proxy Metric**
 
 - **Is measurable.** You can find, collect, and measure the data. Ideally, you can assess the metric in an A/B test, and the metric helps answer the question, “should we launch this feature, or not?” In evaluating a new product strategy, ask yourself, “In an A/B test, what metric would we use to make a go/no-go decision?”
 

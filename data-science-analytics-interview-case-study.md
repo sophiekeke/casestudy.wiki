@@ -1,8 +1,27 @@
 ## https://www.1point3acres.com/bbs/thread-330947-1-1.html
 
-# How to Crack the Data Challenge
+# 如何准备 Data Science/Analytics 面试
 
 之前发的 `how to crack the data challenge` 得到大家好评，很多战友们发来站内信询问如何准备面试。于是再接再厉，把自己的经验总结出来，造福更多的战友们！
+
+先说一下自己的情况。我自己是转专业的，没有相关的学位，国内学校普通，国外更是三流大学读的研究生，年纪还比较大，资质普通的不能再普通的普通人。但是我比较善于总结，比较有耐心（其实就是挂的太多了）。说这些就是希望鼓励那些转专业没有啥信心的同学们，我这么不利的情况下都可以做到，相信只要你不放弃，有策略地去准备，最后一定能有个好结果的。
+
+广告：这次我主要想总结一下如何准备 data science/analytics 面试，重点会放在大家都头疼的 case interview 上面。其实思路跟我写的那篇如何准备 data challenge 差不多。首先你要先明确目标，data science 有很多 track：analytics, inference, machine learning。很多同学在面试初期犯的错误就是：只要是个 ds 职位就去面，但是并没有考虑到自身的情况。你适合什么职位？有多少时间准备？每个人精力有限，这里的每个方向准备的东西都不太一样，都准备得很细，真心没那么多时间。
+
+那么大家会说了：我没啥工作经验，也不知道自己适合什么职位。这个时候可以在面试初期多试试不同的职位。如果你面了三家类似的职位，感觉问题很难，一面就挂了，说明你自己准备不够或者这个职位不适合你。我在面试初期也犯了这种错误，面了很多 ml 职位，还有混到 onsite 的，结果都是被一通虐。我自己还是准备了一些 ml 的东西，发现很多基础的东西都不懂，问得深入了就不行了。后来主攻 analytics 方向，基本所有的都能到 onsite 阶段了，这个时候就离拿到 offer 不远了。
+
+我想说的就是找准一个方向准备，往最深最细的方向去准备。这里给大家科普一下 data science 的整个 lifecycle。Airbnb 的这篇文章介绍得很好：[At Airbnb, Data Science Belongs Everywhere](https://medium.com/airbnb-engineering/at-airbnb-data-science-belongs-everywhere-917250c6beba)。
+
+假设你的目标就是 analytics 方向，你要准备的顺序或者花的时间应该是这样：SQL/R/Python + Case Study > Experiment Design > Machine Learning。所以重点就是 SQL + Case Study。我下面就把这三个主题应该如何准备给大家说一下，重点还是放在 case study 上面。
+
+## 主要准备主题
+
+### SQL/R/Python + Case Study
+
+### Experiment Design
+
+### Machine Learning
+
 
 先说一下自己的情况。我自己是转专业的，没有相关的学位，国内学校普通，国外更是 3 流大学读的研究生，年纪还比较大，资质普通的不能再普通的普通人。但是我比较善于总结，比较有耐心（其实就是挂的太多了）。说这些就是希望鼓励那些转专业没有啥信心的同学们，我这么不利的情况下都可以做到，相信只要你不放弃，有策略的去准备，最后一定能有个好结果的。
 

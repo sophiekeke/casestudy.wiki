@@ -218,3 +218,47 @@ https://www.1point3acres.com/bbs/thread-469408-1-1.html
 
 大概就是以上的这些问题了。你可以发现的是，大多是围绕着 metrics 和如何提高 product performance 来展开的。说实话这些对于 new grads 来说非常不友好，因为没有工作经验。我也是阅读了很多的资料之后才掌握了其中的一些门道。
 
+## 2. 相关资料准备
+
+这里看过的资料太杂了，很多都是零星的网站未能保存下来。能系统整理的不多，我就尽量以经验的方式分享给大家。基本上你要能够像一个 product manager 一样思考问题。
+
+1. **Product School**（[https://www.productschool.com/](https://www.productschool.com/)）
+   - 貌似是各个湾区的 tech 公司的 DS 或 PM 大佬们来分享一些案例和学习经验。我没有买过课程但是看过 YouTube 上的免费视频，非常受益。因为 product 的事情就是在和真正做产品的人的交流中一点一点积累来的。
+2. **Metrics**
+   - 一个关于 Game metrics 的汇总（[19 Metrics Every Mobile Game Needs to Track](https://www.cooladata.com/19-metrics-every-mobile-games-needs-track/)），也有一定的适用性可以扩展到其他 mobile app 上。
+   - [Critical Metrics Every Product Manager Must Track](https://productcoalition.com/critical-metrics-every-product-manager-must-track-c5f1e46e3423)
+3. **A/B Testing**
+   - [A/B 测试中 20 个必须知道的问题](https://www.zhihu.com/question/19903739)
+4. **A Collection of Data Science Takehome Challenges**
+   - 因为版权原因不能 share，但这个真的是非常棒的资源，可以让你有机会解决很多实际的 DS 问题，并且也和 product 有关。如果你周围有朋友能拿到这个资源或者你愿意买的话，非常强烈推荐。能让你对 DS 的日常工作内容有一个本质理解上的飞跃。
+5. **一些个人想法**
+   - 大多的产品问题都是围绕着产品的 metrics 或运营中遇到的问题展开的。如果针对互联网行业来说，一个典型的产品要从推出后经历以下阶段：user acquisition -> user engagement/retention -> monetization。
+   - 讲一个异曲同工的事件来帮助理解吧。了解头条系公司的都知道，公司内有一个流水线作业的产品工厂模式。他们只有三个最核心的职能部门：技术、user growth 和商业化。技术是保障了整体的运营，所以在整体的产品很稳定之后，就要看一下用户的留存率。如果发现用户的留存率（retention）或使用率（engagement）非常高，则进入 user growth 的推动环节，大批量的 marketing 来拉动新的用户增长（user acquisition）。最后把商业化（广告等）的内容接入产品，迅速变现。虽然顺序和我说的不太一样，但是实际上就是在这三个部分对一个产品进行不断的迭代。所以 metrics 也离不开这三个部分。user acquisition 讲求新用户注册率，user engagement 讲求 DAU（日活量），monetization 讲求 LTV 和 ARPDAU（Average Revenue Per Daily Active User）等等。逐渐加深对互联网产品的理解，就能更好地应对 metrics 的问题。面试中 metrics 的问题，本质上一切都是为了产品迭代和用户增长以及变现。
+   - 关于产品中被问到的 A/B testing 的问题，很多是面试官为了考察你是否能针对特定的情况来分析 A/B testing 的结果。只看 P-value 是非常学生的思维，具体情况中的 A/B testing 是要从一开始的 new feature 的想法到后来设计整体的实验再到分析结果再到最后给建议的一整个流程。面试官想要的是一个批判思维，需要你对每一个步骤都扣得非常细致，以此来确保实验和你的结论之间没有断层。
+
+---
+
+## 个人心得
+
+呼....终于写完了...写了整整两天。不得不吐槽一句地里这个发帖的东西是真的不好用，动不动就草稿消失不见了，不然也不至于写这么久。
+
+写这个初衷是为了 share 一些想法给周围的朋友，帮助他们也能拿到心仪的 offer。东西有些多，但是不希望吓到大家，只是尽可能地把自己用过的资源和材料都分享出来，也贴上了链接，方便大家取用。基本上我把所有的学习过程和资源都已经分享给大家了，除了自己的笔记之外。不 share 的理由我已经在前面写过了~希望大家能善用这些资源自己做总结，会很有收获。
+
+如果对于面试的问题有自己的回答，可以发到留言区，我会定期查看和回复，大家也要可以交流。从开始着手修改简历到最后拿到一个自己算满意的 offer 基本上花了（1 月份~5 月份） + （9~12 月）总共 8 个多月的时间。应该算比较久的时间。感觉我是挂掉了很多面试之后，才开始慢慢系统的整理。整理之后就思路清晰很多了。
+
+祝小伙伴都早日上岸~
+
+### 其他补充资源
+
+1. 我自己的 coding 笔记，excel 形式的，在附件 1 中。
+2. 一些我整理的学习笔记截图，在附件 1 中，方便大家参考。
+3. ML cheat sheet，在附件 1 中。
+4. 一本好书：《Data Science for Business》。我还在读的过程中。
+5. 一本能理解 Data Science 在现代企业里的作用的书：《Lean Analytics》。需要大家自己找找免费版或者买一本，我读了 70%，真的很值得一读。
+6. **Big list of DS/ML interview resources**：[The Big List of DS/ML Interview Resources](https://towardsdatascience.com/the-big-list-of-ds-ml-interview-resources-2db4f651bd63)
+7. **Notes and technical questions from interviewing as a Data Scientist in 2018**：[Notes and Technical Questions](https://towardsdatascience.com/notes-and-technical-questions-from-interviewing-as-a-data-scientist-in-2018-20e7e3ee4ab3)
+8. **Videos of one of my favorite YouTuber: Joma (a DS/SDE with an amazing experience in big names)**：
+   1. [5 Tips for Landing a Data Science Job](https://www.youtube.com/watch?v=5fA4xx3spQY)
+
+
+

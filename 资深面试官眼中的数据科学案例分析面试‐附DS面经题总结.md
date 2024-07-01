@@ -1,3 +1,12 @@
+
+
+
+When interviewer didn't give enough hit, just make a strong assumption and ask clarify question and double confirm with them.
+Usually the assumption of impact would be related to the company/org goal, topline metrics extra.
+Do not stuck if he or she doesn't give you hints.
+
+
+
 https://www.1point3acres.com/bbs/thread-799086-1-1.html
 
 # 数据科学岗位的面试准备
@@ -20,3 +29,13 @@ https://www.1point3acres.com/bbs/thread-799086-1-1.html
 - **[Data Analyst]** How to evaluate the business impact of a new feature in Instagram Stories?
 - **[Data Scientist]** How to design a user targeting system to improve email click rate?
 
+随后求职者需要在 30-40 分钟的时间内通过与面试官的沟通给出一套完整的解决方案。在这个过程中，面试官主要考察以下 3 点：
+
+1. **分析问题的能力 - systematic thinking**
+    - 在 case study 面试中，我们第一步要做的事情就是 transfer the abstract business question to a verifiable problem with quantitative approaches。求职者需要通过与面试官的沟通来 clarify questions and define metrics。很可惜的是，很多 junior 求职者会忽视这一点，经常在面试前 5 分钟问题还没定义清楚的情况下就开始在白板上写公式。这种行为大部分情况下都是 red flag。
+
+2. **对基础知识点的深刻理解**
+    - Case study 面试在很多情况下也包含理论知识考察的部分。现在极少有公司会利用填空选择题来考察机器学习理论问题，但是面试官会在 case study 问题讨论中结合你选取的分析方法来针对一两个知识点做 deep dive。这里考察的知识点一般都是经典的机器学习基础知识，不会涉及到很复杂的概念或者最近几个月新发布的研究成果。
+
+3. **数据系统设计能力**
+    - 优秀的 case study solution 一定是建立在一套完整的分析框架基础上，它保证了我们在分析问题的时候不漏掉任何一个关键环节。这在实际工作中也是非常重要的。对于 data analysis problem，这个框架可能是 A/B testing experimental design framework；对于 machine learning modeling problem，这个框架可能是 model training workflow。建议求职者在备考时把常见的解决问题框架总结好（在后文的具体案例中我给出了 2 个例子），面试时甚至可以把这个框架直接画在白板上，然后有侧重点地进行讨论。很多朋友反映在 case study 面试时“无话可说”，出现这种问题的主要原因是面试时脑中没有一个预先总结好的框架。

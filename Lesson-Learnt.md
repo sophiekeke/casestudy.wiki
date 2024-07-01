@@ -1,6 +1,6 @@
 # Self Lesson Learnt
 
-Do not answer immediately. Just grab paper and prepare the key points/framework and outline the structure to tackle the problem.
+Do not answer immediately. Grab paper and prepare the key points/framework and outline the structure to tackle the problem.
 
 1. **Understand the problem**
 2. **Clarify the question**

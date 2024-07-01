@@ -32,7 +32,6 @@ Case study 面试在很多情况下也包含理论知识考察的部分。现在
 
 以上讲的内容比较抽象，下面我结合一道经典的 recommendation system case study 面试题来做举例说明。
 
-广告: 以上讲的内容比较抽象，下面我结合一道经典的 recommendation system case study 面试题来做举例说明。
 
 
 

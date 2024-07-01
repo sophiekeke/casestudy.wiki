@@ -1,6 +1,8 @@
 # Self Lesson Learnt
 
 Do not answer immediately. Grab paper and prepare the key points/framework and outline the structure to tackle the problem.
+When the interviewer doesn't give enough hints, make a strong assumption and ask clarifying questions to double-check with them. Usually, the assumption of impact would be related to the company/org goal, topline metrics, etc. Do not get stuck if he or she doesn't give you hints.
+
 
 1. **Understand the problem**
 2. **Clarify the question**

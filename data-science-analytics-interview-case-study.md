@@ -18,9 +18,31 @@
 
 ### SQL/R/Python + Case Study
 
-### Experiment Design
+#### Google и SQL/PYTHON/R
+这里主要就是考察 data munipulation，你能不能把复杂的逻辑转换到代码执行上面。
 
-### Machine Learning
+**SQL**：
+SQL 我暂时没有看到特别好的资料，觉得最有用的还是地里的面经。如果真的一点都不懂的话，可以看看 w3school 上面的题目，再把 leetcode 上面 database 的题目练习一下就行。最后面试前还是得刷面经，重点是逻辑一定要清楚，边缘 case 考虑到。我遇到的 SQL 常考的有：各种 join, union/except/intersect, 各种 aggregate function（sum, count, average), case when, windows function（lag, lead, rank)。把我说的这几个都懂明白了怎么用应该应付一般的 SQL 没啥问题。不过 SQL 很多时候都是逻辑比较复杂，真正写起来并不复杂，这种只能靠多见题目了，没有啥捷径。
+
+**Python/R**：
+我主要用 python。考的题目无外乎就是把 SQL 题目再用 python 写一遍，基本都是用 pandas 来写。如果对 pandas 不太熟悉，可以看看 kaggle 上面别人用 python 写的代码，主要看他们如何做 data munipulation 那块。另外对基本的数据结构也要了解，比如什么是 list, tuple, set, dictionary。各大网站都有很多 python 的公开课，有时间就自己去上上吧，毕竟打好基础挺重要的。实在没时间就把 kaggle 别人写的代码弄明白了就够用了。
+
+### Case Study
+
+重中之重！这块有点像咨询公司的 case interview，也是考察能不能把问题 breakdown，能不能发散把各种情况想的比较全面。不同的是我们 ds 面 case interview 更关注从数据的角度去解决问题，从用户使用产品的 lifecycle 出发去定义 metrics。但是我还是建议去看一下咨询公司面试题目，学习一下他们答题的 structure，如何跟面试官保持一个很愉快的 conversation。这里推荐 Victor Cheng 的 case study interview，可以从喜马拉雅 fm 里面听，很适合上下班的时候听：[Victor Cheng - Case Study Interview](http://www.ximalaya.com/5269453/album/6414597?feed=reset)。
+
+下面我来总结一下典型的 case study 常见题目以及答题思路，这类问题并没有一个统一的答案，只要是合理的就可以。
+
+#### Diagnostic Problem
+
+这类问题通常是发现某个 kpi 某天突然下降了，该咋办？这类问题就是考察你能不能把一个 business 问题一步一步的 breakdown 找到问题所在。一般的思路都是先从数据搜集的是否正确，是否这个 kpi 有 seasonality，这个 kpi 有哪些不同的 segment 等等这几点出发。举个最简单的例子：某社交网络发现用户使用 likes 的功能今天突然下降了 10%，你觉得是为啥？
+
+首先你可以问面试官咱们的数据搜集的正确与否，这个功能是不是有 seasonality，是不是今天有个 special events 发生（比如自然灾害大家都断网了）。切记要 keep this as a conversation，不要你一个劲儿的在那里说说说。根据面试官给你的引导，下一步就是如何 breakdown。你可以先说 likes 下降了是指哪个部分下降了，有 friends, post, pages or events。你还可以从另外一个角度 breakdown，比如是哪个地区的 likes 下降了。记住 understand the context is very important! 不要先急着答题，要先把数据的背景了解清楚。基本你把背景了解清楚了，也就找到了问题所在了。
+
+#### How to Measure the Success of a New Product/Feature
+
+这类问题一般就是我想改变或者增加一个产品的功能，如何衡量是不是成功了。这种问题的思路一般都是先搞清楚产品的目标是什么。你可以问面试官：what is the goal of this product? 从目标出发先定义衡量的 metrics，然后就是做实验了，根据实验结果来判断是否成功。在定义 metrics 的时候要想的全，哪些 metrics 对你的目标是最重要的。另外也不要忘了定义 counter metrics。我在下面会用一个例子来解释定义 metrics。注意一点就是不要仍给面试官一堆 list，想 3 个最重要的就可以了。做完实验后面试官会有一些 follow up 问题，比如 metric A 增加，metric B 减少；或者 metric A 增加了 2%，那么这些情况下是否应该...
+
 
 
 先说一下自己的情况。我自己是转专业的，没有相关的学位，国内学校普通，国外更是 3 流大学读的研究生，年纪还比较大，资质普通的不能再普通的普通人。但是我比较善于总结，比较有耐心（其实就是挂的太多了）。说这些就是希望鼓励那些转专业没有啥信心的同学们，我这么不利的情况下都可以做到，相信只要你不放弃，有策略的去准备，最后一定能有个好结果的。

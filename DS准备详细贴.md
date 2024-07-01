@@ -138,3 +138,83 @@ https://www.1point3acres.com/bbs/thread-469408-1-1.html
 6. **Using python to calculate a 30-day rolling profit.** (大致就是要用 python 写一个 rolling window)
 
 还有更多的我就不一一列出来了。写代码真是没什么捷径好走，我的建议是平时自己遇到问题就多搜一搜，然后能手写的时候尝试手写不要调包。久而久之就熟练了。
+
+## 2. 相关资料准备
+
+1. **算法自然是逃不过 Leetcode 了**
+   - 虽然 CS 的同学用的比较多，但是想申 DS 的话我觉得 Easy 和 Medium 水平的刷一刷有利无害。
+2. **讲算法的，我只看过 YouTube 上的一些视频**
+   - 觉得非常不错，但是也只是试了试，有兴趣的同学可以多研究研究。
+3. **划重点，大家在面 online coding 的轮次之前，千万记得去 Glassdoor 上看一下会不会有人分享一些题目**
+   - 遇不到原题权当练手，遇到原题了的话简直不要太爽。（glassdoor -> a company -> interview question -> title）
+4. **熟悉 R**
+   - 我是和同学一起在上学期间刷完了 Datacamp 上所有的 R 的课程，入门很合适。
+5. **熟悉 Python**
+   - Datacamp 刷了一些，并没刷完。我推荐的是 Udemy 家的两个课：Data Analysis with Pandas and Python 和 Python for Data Science and Machine Learning Bootcamp。非常简单易懂，上手率非常高。
+   - 一个好网站，同学推荐的：real python
+   - 手上如果还有书就更好了，甩给你们一些选项：[Best Python Books](https://realpython.com/best-python-books/)
+
+## SQL
+
+这一部分可能是我找工作的时候最有启发的部分了。因为我们的学校项目没有很重视 SQL，我个人又觉得 SQL 很简单所以一直没怎么上心。后来挂了几次之后才发现其实 SQL 考的难起来也是挺难的。所以写一些心得分享给大家。
+
+### 1. 常见面试问题
+
+1. **What is the difference between union and union all? where and having?**
+2. **Table [in_app_purchase]:**
+   - uid: unique user id.
+   - timestamp: specific timestamp detailed to seconds.
+   - purchase amount: the amount of a one-time purchase.
+   - This is a table containing in-app purchase data. A certain user could have multiple purchases on the same day.
+   - **Question 1**: List out the top 3 names of the users who have the most purchase amount on '2018-01-01'
+   - **Question 2**: Sort the table by timestamp for each user. Create a new column named "cum amount" which calculates the cumulative amount of a certain user of purchase on the same day.
+   - **Question 3**: For each day, calculate the growth rate of purchase amount compared to the previous day. if no result for a previous day, show 'Null'.
+   - **Question 4**: For each day, calculate a 30-day rolling average purchase amount.
+3. **Table [Friending]:**
+   - time = timestamp of the action
+   - date = human-readable timestamp, i.e., 20108-01-01
+   - action = {'send', 'accept'}
+   - actor_id = uid of the person pressing the button to take the action
+   - target_id = uid of another person who is involved in the action
+   - **Question**: What was the friend request acceptance rate for requests sent out on 2018-01-01?
+
+因为时间关系我没有再陈列更多，但最典型的题目我已经写出来了。
+- 题目二涵盖了简单的 aggregate 问题，cumulative 问题，rolling window 问题等等。搞定这些，其他的都只是一些简单变形。
+- 题目三涵盖了 self-join，并且有一些 tricky 的大于等于号的应用，有兴趣可以在地里查一下 Facebook 面经的解答。
+- 其他的题目无非是多了一些 table，join 麻烦一些或者加了一些 case when，难度都不会有太大的变化。做好几个经典题，然后自己整理好就可以以不变应万变了。
+
+### 2. 相关资料准备
+
+1. **扫盲网站**：SQL ZOO 和 W3schools，非常实用，适合翻阅。
+2. **两个 Udemy 的 SQL 课**
+   - 我女朋友用的，一周时间几乎 0 基础跟下来，进步非常快：SQL - MySQL for Data Analytics and Business Intelligence 和 The Ultimate MySQL Bootcamp。
+3. **刷题**
+   - Leetcode 上有一些题，可以做一下。还有好心人直接做了个整理，在这里：summary of sql in leetcode。
+   - Hackerrank 上的题自然是要全刷光的，因为难度非常简单，快的话一两天也许就做完了。
+4. **更多网站**： [18 best sql online learning resources](https://www.websiteplanet.com/blog/best-sites-to-learn-sql-online/)
+5. **建议自己下载一个 MySQL 装到电脑上**
+   - 模拟真实的 SQL 环境来学习。
+6. **MySQL 里关于 Windows function 和 frame clause 的教程**：
+   - [Windows function](https://dev.mysql.com/doc/refman/8.0/en/window-functions-usage.html) ，[Frame Clause](https://dev.mysql.com/doc/refman/8.0/en/window-functions-frames.html)。这个非常重要，windows function 可以说是 SQL 面试里的大杀器，非常节省时间而且思路清晰。
+7. **建议也学会用 WITH common_table_expression**
+   - 可以让你的 SQL 看起来非常整洁和容易理解。
+8. **最最重要的来了**：
+   - 如果你觉得刷完题或者学完以上的内容就万事大吉了，那还真的不是。我一开始也有这样的误区。实际上刷完 Hackerrank 也并不能帮你很快的做出我给的例题。
+   - 实际上，对于 metrics 或者 product 的了解能够帮助你很好的准备 SQL 面试，因为所有的 SQL 面试都是围绕着**与 business 相关的 metrics**而展开的。
+   - 举例而言，游戏公司一定会考 DAU（daily active user）或者 purchase rate, Facebook 就会是 friend request 相关的，以此类推。所以熟悉你申请公司的业务再针对性准备 SQL，一定会事半功倍。
+
+## Product Sense
+
+### 1. 常见面试问题
+
+1. **Today you immediately notice that our app's new users are doubled. What could be the reason? Do you think it's good or not?**
+2. **If we have an app with in-app purchase, name at least 4 metrics you would like to monitor in your dashboard.**
+3. **If you are running an A/B testing and find that the result is very positive, thus you decide to launch it. In the first 2 weeks, the performance of our website is very positive. However, with time flying by, all metrics seem to go back to normal. How will you explain this result?**
+4. **Assume we are Facebook and we would like to add a new 'love' button. Should we do this?**
+5. **We are running 30 tests at the same time, trying different versions of our home page. In only one case test wins against the old home page. P-value is 0.04. Would you make the change?**
+6. **If after running an A/B testing you find the fact that the desired metric (i.e., Click Through Rate) is going up while another metric is decreasing (i.e., Clicks). How would you make a decision?**
+7. **Assume that you are assigned to estimate the LTV (lifetime value) of our game app player. What kind of metrics would you like to calculate so as to make a good prediction? Assume that you already collect all that you want. How would you make this prediction/estimation?**
+8. **If you got a chance to add on new features for our app to increase our profit within a very short term. What will you do?**
+
+大概就是以上的这些问题了。你可以发现的是，大多是围绕着 metrics 和如何提高 product performance 来展开的。说实话这些对于 new grads 来说非常不友好，因为没有工作经验。我也是阅读了很多的资料之后才掌握了其中的一些门道。
+

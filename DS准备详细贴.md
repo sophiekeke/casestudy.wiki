@@ -48,7 +48,7 @@ https://www.1point3acres.com/bbs/thread-469408-1-1.html
 接下来我逐个来说，最后再做个大总结。
 
 
-```markdown
+
 ## Machine Learning
 
 ### 1. 常见面试问题
@@ -81,4 +81,3 @@ https://www.1point3acres.com/bbs/thread-469408-1-1.html
    - 入门神书不解释，可惜我第一本看的不是它，所以后来大多当作工具书用了，需要的时候才查阅一下。
 4. **《Practical Statistics for Data Scientists: 50 Essential Concepts》**
    - 很实用的一本书，专讲一些细小知识，不深但是读完会感觉多了些对 ML 的理解。
-```

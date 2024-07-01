@@ -44,49 +44,11 @@ SQL 我暂时没有看到特别好的资料，觉得最有用的还是地里的�
 这类问题一般就是我想改变或者增加一个产品的功能，如何衡量是不是成功了。这种问题的思路一般都是先搞清楚产品的目标是什么。你可以问面试官：what is the goal of this product? 从目标出发先定义衡量的 metrics，然后就是做实验了，根据实验结果来判断是否成功。在定义 metrics 的时候要想的全，哪些 metrics 对你的目标是最重要的。另外也不要忘了定义 counter metrics。我在下面会用一个例子来解释定义 metrics。注意一点就是不要仍给面试官一堆 list，想 3 个最重要的就可以了。做完实验后面试官会有一些 follow up 问题，比如 metric A 增加，metric B 减少；或者 metric A 增加了 2%，那么这些情况下是否应该...
 
 
+就会问你为啥选这个模型，如何评价模型好坏，这个模型的优缺点是啥这种非常标准化的问题，如果是 classification problem，他们会问如何决定 false positive 或 false negative 重要。其实这个时候还是要结合产品来说。比如某信用卡 fraud detection 产品，那么减小 false positive 就比较重要，因为如果你的 false positive rate 太高了，很多不应该被 decline 的人都被 decline 了，大家就不会用你的产品了。反之如果是癌症 detection 模型，那么 false negative 就比较重要了，因为本来人家得了绝症，但是你没有发现，结果延误了治疗。这个知乎帖子总结了 ml 常见问题，对于面 analytics，甚至 inference track 来说，都足够了。链接在这里：[ML 常见问题总结](https://www.zhihu.com/question/62482926/answer/210531386?from=timeline&isappinstalled=0)
 
-先说一下自己的情况。我自己是转专业的，没有相关的学位，国内学校普通，国外更是 3 流大学读的研究生，年纪还比较大，资质普通的不能再普通的普通人。但是我比较善于总结，比较有耐心（其实就是挂的太多了）。说这些就是希望鼓励那些转专业没有啥信心的同学们，我这么不利的情况下都可以做到，相信只要你不放弃，有策略的去准备，最后一定能有个好结果的。
+最后对于转专业的同学来说，如果有时间精力跟金钱，还是可以考虑读一个 data science 相关的 master program。湾区的同学推荐 Master in Data Science from University of San Francisco。这个项目只有一年，强度很大，但是期间负责安排实习工作，毕业的人都能找到不错的工作，就算一开始是个不知名小公司，但是一年后都纷纷跳到了大公司。对于 Ph.D 的同学，可以考虑去个 boot camp，首推 insights data science，这个 bar 很高，但是只要进去了，工作都找的非常好，很多公司比如 facebook、airbnb 等都跟他们有合作项目的，很多都是直接 on site。
 
-广告: 以上讲的内容比较抽象，下面我结合一道经典的 recommendation system case study 面试题来做举例说明。
+吐血总结了这么多，就是希望能够帮助更多的同学，尤其是转行的同学找到理想的工作。虽然 ds 这行比较杂，涉及多学科，不好准备。但是其实都是有套路可循的。还是多总结，多跟别人讨论。希望我的这点总结能够对大家有点指导意义。
 
-## 实战面试题 - 广告推荐系统设计
 
-### Interview Question: How to design a recommendation system to optimize ads efficiency on Facebook Platform?
 
-推荐系统问题是 case study 面试的常见内容，类似的大部分问题主要是关注在推荐系统 content relevance & personalization 的方向。而这道题中又引入了在线广告这个场景，因此考察角度会更加多样化。
-
-这道题目中包含的 11 个 follow-ups 来自于我在工作和面试中的经验总结，基本包含了数据科学不同岗位 (Data Analyst, Data Scientist, Machine Learning Engineer) 面试中的常见考点，希望能给大家在面试备考方向上提供一些参考。
-
-### Q1: How to define "ads efficiency"?
-
-这一步就是我在前面提到的 "clarify questions and define metrics"。它在任何数据科学岗位的 case study 面试中都是重要环节。在很多情况下面试官甚至会故意在介绍面试题的时候不给出清晰的 metric definition，而是希望求职者主动与面试官沟通来 clarifiy 这些细节。
-
-回到这个问题，对于 efficiency 的定义首先可以从每个广告推荐商品对应的 engagement metrics 入手，包括: impressions, clicks, conversions, conversions without cancellation 等等。
-
-进一步地，我们可以把广告相关的 cost 引入到 efficiency 的定义，包括: Cost per Click (CPC), Cost per Acquisition (CPA), Return on Investment (ROI) 等。此外，如果求职者在广告行业有一些 domain knowledge 的话，还可以讨论一些 advanced metrics，比如 ads incremental value，即对比没有广告情况下 organic traffic 带来的 revenue 与有广告情况下整体 revenue 的增量差值。其他可以提到的影响 ads efficiency 定义的因素还包括 ads attribution logic, user lifetime value (LTV) 等。
-
-对这个问题的讨论可以算是 Data Analyst 面试最关键的环节，它会与后续的实验设计等步骤相关联，因此讨论得会比较细致。而对于 Machine Learning Engineer 岗位的面试，我们一般不会在这一步停留过长时间。
-
-### Q2: What data do you need?
-
-这一步包括 feature definition 和 table schema design。在实际工作中很多情况下我们做数据分析或者建模工作所需要的数据并不是现成的，我们需要自己定义 table schema 甚至自己在产品中添加 log 来收集数据。这也是实际工作与 kaggle competitions 或 course projects 的区别之一。
-
-Table schema design 并不难，我们需要注意结合数据内容的安全级别和数据量大小把信息分类存放。
-
-#### Table Schema Examples
-
-- **User profile table**
-  | USER ID | USER NAME | NATIONALITY | ACCOUNT CREATION TIME |
-  |---------|-----------|-------------|-----------------------|
-
-- **Product feature table**
-  | PRODUCT ID | PRICE | COLOR | TEXTURE |
-  |------------|-------|-------|---------|
-
-- **User-item activities table**
-  | USER ID | PRODUCT ID | IMPRESSION | CLICK |
-  |---------|------------|------------|-------|
-
-- **Ads table**
-  | CAMPAIGN ID | AD ID | PRODUCT LIST | AUDIENCE GROUP |
-  |-------------|-------|--------------|----------------|

@@ -15,7 +15,6 @@ https://www.1point3acres.com/bbs/thread-799086-1-1.html
 在 Data Scientist 或 Machine Learning Engineer 面试中，它会被叫做 machine learning applications/system interview、machine learning theory interview 等等，涉及的内容包括机器学习模型知识、machine learning workflow design 等，有时也会包括一些类似于软件工程师面试中 distributed system design 的内容。
 
 在面试过程中，面试官会首先结合具体的产品应用场景提出一个问题，比如...
-## 案例分析面试的考察内容
 
 ### [Data Analyst] How to evaluate the business impact of a new feature in Instagram Stories?
 ### [Data Scientist] How to design a user targeting system to improve email click rate?

@@ -81,3 +81,60 @@ https://www.1point3acres.com/bbs/thread-469408-1-1.html
    - 入门神书不解释，可惜我第一本看的不是它，所以后来大多当作工具书用了，需要的时候才查阅一下。
 4. **《Practical Statistics for Data Scientists: 50 Essential Concepts》**
    - 很实用的一本书，专讲一些细小知识，不深但是读完会感觉多了些对 ML 的理解。
+
+### 5. 书和课说完了，肯定得推一下 Medium 了
+
+尤其是 Towards Data Science 专题，相信熟悉的人都知道里面的文章有多么实用。我比较喜欢的是里面某个作者写的 Machine Learning 101（[🔗 medium.com](https://medium.com/)）这个小专题，非常浅显易懂，适合初学者用具象的方式理解抽象算法。
+
+### 6. StackOverflow
+
+[StackOverflow](https://stackoverflow.com/) 自然也是不能漏掉的，学 data 或者编程总会遇到很细枝末节的问题，这些一般文章里没有，所以就需要求助社群的力量了。
+
+### 7. 最后的最后，务必亲手写两三个 project
+
+哪怕是调包写，也比没写过强，不然面试也会很尴尬的。
+
+## 统计，概率与 A/B testing
+
+### 1. 常见面试问题
+
+1. **What is p-value? What is confidence interval? Explain them to a product manager or non-technical person.** (很明显人家不想让你回答: 画个正态分布然后两边各卡5% (￣▽￣)" )
+2. **How do you understand the "Power" of a statistical test?**
+3. **If a distribution is right-skewed, what's the relationship between median, mode, and mean?**
+4. **When do you use T-test instead of Z-test? List some differences between these two.**
+5. **Dice problem-1: How will you test if a coin is fair or not? How will you design the process (有时会要求编程实现)? What test would you use?**
+6. **Dice problem-2: How to simulate a fair coin with one unfair coin?**
+7. **3 door questions.** (自行 google 吧，经典题之一)
+8. **Bayes Questions: Tom takes a cancer test and the test is advertised as being 99% accurate: if you have cancer you will test positive 99% of the time, and if you don't have cancer, you will test negative 99% of the time. If 1% of all people have cancer and Tom tests positive, what is the probability that Tom has the disease?** (非常经典的 cancer screen 题，做会这一道，其他都没问题了)
+9. **How do you calculate the sample size for an A/B testing?**
+10. **If after running an A/B testing you find the fact that the desired metric (i.e., Click Through Rate) is going up while another metric is decreasing (i.e., Clicks). How would you make a decision?**
+11. **Now assuming you have an A/B testing result reflecting your test result is kind of negative (i.e., p-value ≈ 20%). How will you communicate with the product manager?**
+    - **If given the above 20% p-value, the product manager still decides to launch this new feature, how would you claim your suggestions and alerts?**
+
+### 2. 相关资料准备
+
+1. **A/B testing 的资料首推的是 Udacity 上免费的 A/B testing (by Google) 的课**
+   - 同学们的评价都还不错，很适合全面的了解一下 A/B testing。
+2. **其余的 A/B testing 的内容大多来自于 Medium 上的好文**
+   - 原因是 A/B testing 是一个要和实际的业界应用场景结合的东西，只知道原理和基本不懂没啥区别。所以要去看一看业界的人写的关于 A/B testing 的文章，只有带着案例看，才能懂面试中的问题都应该怎么样回答。
+3. **如果有在工作的学长姐、长辈等等，一定要不吝啬的问 A/B 方面的问题**
+   - 他们说个十几二十分钟，能省下你很多时间去到处扒资料，原因同上条不解释。
+4. **Stats 的话，有一个非常快的捡起一些统计学基础的内容是 Coursera 上的 intro to stats and prob 课程**
+   - 很快，一个下午就可以看完。
+5. **我要推一波我用的很多的 Udemy 的课程了**
+   - 他们家经常打折，我赶 9 刀一节课的时候买的，Data Science Career Guide - Interview Preparation，还是很不错的。课程轻量，学起来无压力。
+6. **概率题对大多数中国学生来说都没问题**
+   - 都是高中学过的，稍加捡起就行。Udemy 的课就可以帮你捡起来。
+
+## Online coding (Python + R)
+
+### 1. 我遇到的面试问题（这个考的五花八门，所以不敢说是最常见的）
+
+1. **Report the biggest sum of a continuous 3 numbers in a list? With the related index?**
+2. **Dynamic programming problem: Now you have 5 types of coins (1, 2, 3, 5, 8) and a total sum (a big number, say 589). How many different combinations of coins can you find to reach this total sum?**
+3. **Please write a function to reverse the key and value in a dictionary. When you have repeated values, please only keep the first key as the new value.**
+4. **Similarly to the "gather" and "spread" functions in the tidyr package, write a one by yourself and test it using XXX dataset.**
+5. **Given a log file with rows featuring a date, a number, and then a string of names, parse the log file and return the count of unique names aggregated by month.** (我的不是这个原题，但是意思很像)
+6. **Using python to calculate a 30-day rolling profit.** (大致就是要用 python 写一个 rolling window)
+
+还有更多的我就不一一列出来了。写代码真是没什么捷径好走，我的建议是平时自己遇到问题就多搜一搜，然后能手写的时候尝试手写不要调包。久而久之就熟练了。

@@ -1,4 +1,5 @@
 https://www.1point3acres.com/bbs/thread-679303-1-1.html
+
 Product sense/metrics的问题在面试当中很重要，尤其是好的公司都会问到。对于new grad或者转行的人来说，没有实际工作经验好像就很难回答。其实好好准备，多看多读就没有问题。回答这类问题的关键就在于总结类型和用套路。
 这里分享一些，我自己学到的一些类型和套路。欢迎大家补充。
 类型1: Define Metrics

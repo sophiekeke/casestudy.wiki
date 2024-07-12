@@ -51,11 +51,11 @@ Lyft’s ETA increased by x%, what would you do?
 5. 最后总结已经做一个推荐。
 分享一些Youtube视频给不爱读书的小伙伴。Youtube上面讲product sense干货挺少的。大部分都是一些mock interview感觉不是特别有用。以下是个人找到的比较有用的。欢迎补充。
 讲座比较长，其他帖子也分享过。. Χ
-🔗 www.youtube.com
+🔗 https://youtu.be/snZQxQVTpXo
 套路总结干货。
-🔗 www.youtube.com
+🔗 [www.youtube.com](https://youtu.be/snZQxQVTpXo)
 User journey的套路。
-🔗 www.youtube.com
+🔗 [www.youtube.com](https://youtu.be/BmzD_u5gjpo)
 补充内容 (2020-10-18 13:30):
 套路总结干货:
-🔗 www.youtube.com
+🔗 [www.youtube.com](https://youtu.be/nPJKFWMiIC8)

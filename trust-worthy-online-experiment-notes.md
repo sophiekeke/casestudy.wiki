@@ -1,5 +1,5 @@
 # Chapter 6: 
-[Measuring Metrics](https://www.exp-platform.com/Documents/2016CIKM_MeasuringMetrics.pdf)
+[Measuring Metrics Pavel Dmitriev Xian Wu 2016](https://www.exp-platform.com/Documents/2016CIKM_MeasuringMetrics.pdf)
 
 ## Normalization:
 

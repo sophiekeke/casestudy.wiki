@@ -1,5 +1,6 @@
 # Chapter 6: 
 [Measuring Metrics Pavel Dmitriev Xian Wu 2016](https://www.exp-platform.com/Documents/2016CIKM_MeasuringMetrics.pdf)
+[Improving the Sensitivity of Online Controlled Experiments: Case Studies at Netflix] (https://www.kdd.org/kdd2016/papers/files/adp0945-xieA.pdf)
 
 ## 4.3.1 Sensitivity
 

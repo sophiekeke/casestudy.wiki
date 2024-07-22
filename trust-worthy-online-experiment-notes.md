@@ -31,3 +31,14 @@ Assuming we are not changing the statistical test used, sensitivity depends on t
 
 - The primary reason these techniques increase sensitivity is that they reduce the noise in the data. High variance metrics are influenced by extreme values and outliers, making it difficult to detect genuine changes or trends. By normalizing or truncating the data, the variance is reduced, and the metric becomes more stable and sensitive to actual changes in user behavior or system performance.
 
+
+
+## 4.3.2 Alignment with User Value
+#### Direction of Label Agreement:
+- **Positive (+):** Increased metric values lead to higher agreement.
+- **Negative (-):** Decreased metric values lead to higher agreement.
+  
+**Examples:**
+- **Ads Click Rate:** Has a negative direction, indicating that increased engagement with ads typically degrades user value, while poorer search results quality increases ad engagement.
+- **Queries per User and Queries per Session:** Show better agreement in the negative direction, as improved search quality reduces the need for query reformulations, leading to fewer queries.
+

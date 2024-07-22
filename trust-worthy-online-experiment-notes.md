@@ -1,6 +1,16 @@
 # Chapter 6: 
 [Measuring Metrics Pavel Dmitriev Xian Wu 2016](https://www.exp-platform.com/Documents/2016CIKM_MeasuringMetrics.pdf)
 
+## 4.3.1 Sensitivity
+
+In the context of a controlled experiment, sensitivity of a metric refers to the amount of data needed for the metric to show that a treatment-control delta of a specific magnitude is statistically significant. Sensitivity is important because more sensitive metrics allow detecting small changes sooner, shortening the time required for running an experiment and improving experimentation and decision-making agility. While, as we discuss later, sensitivity is not the only aspect to consider when deciding which metric to focus on, comparing metrics on the sensitivity axis provides useful insights.
+
+Assuming we are not changing the statistical test used, sensitivity depends on three factors:
+- The amount of data (number of users or queries in our case)
+- The variance of the metric
+- The effect size (treatment-control delta)
+
+
 ## Normalization:
 
 - **Reduction in Variance:** 

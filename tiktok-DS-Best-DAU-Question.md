@@ -1,4 +1,5 @@
 https://www.youtube.com/watch?v=1xh1Uj22YOU
+https://www.interviewquery.com/questions/best-dau?utm_source=youtube&utm_medium=social
 # Best DAU Question
 
 Let's say that you work at TikTok. The goal for the company next quarter is to increase the daily active users metric (DAU).

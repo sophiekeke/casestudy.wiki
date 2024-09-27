@@ -28,6 +28,6 @@ The goal for the company next quarter is to increase the daily active users metr
 **Question 1**
 
 How do you figure out which executive is right?
-- Revenue, cost, and time of effort.
+- Revenue, cost, and time of effort.(guardrail metrics revenue)
 - Historical data to see which executive is right. DAU
 

@@ -17,3 +17,17 @@ Tricky TikTok Data Science Case Study Interview Question - Best DAU
 Background research
 --revenue stream for tiktok: advertising , in-fed ads, branded hashtags, challenges, branded effects, tiktok shop, virtual gifts and coins, tiktok business
 --revenue, cost, latency, time
+
+**Goal**
+
+The goal for the company next quarter is to increase the daily active users metric (DAU).
+
+- How is active defined?
+  - Minimum of 1 hour.
+
+**Question 1**
+
+How do you figure out which executive is right?
+- Revenue, cost, and time of effort.
+- Historical data to see which executive is right. DAU
+

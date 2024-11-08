@@ -74,3 +74,4 @@ Therefore, the relationship between two variables can have a covariance that see
 
 <img width="730" alt="image" src="https://github.com/user-attachments/assets/0fca8f7e-d05b-45b8-a4d1-33d7ff1cdf97">
 
+<img width="891" alt="image" src="https://github.com/user-attachments/assets/6fd9da9a-0843-4484-af38-b62952532344">

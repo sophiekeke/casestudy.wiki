@@ -59,3 +59,18 @@ Posterior Probability P(Churn | Inactive for X days)P(Churn | Inactive for X day
 ![image](https://github.com/user-attachments/assets/1994bab0-eda0-45a9-aa99-806d28378608)
 Based on this calculation, there’s a 45% probability that a user will churn if they haven’t logged in for 30 days. This is significantly higher than the overall churn rate of 15%, suggesting that a 30-day inactivity period is a strong indicator of potential churn.
 
+
+5. What is the difference between covariance and correlation? Provide an example.
+Covariance can take on any numeric value, while correlation can only take on values between -1 (strong inverse correlation) and 1 (strong direct correlation).
+
+Note: A zero value for correlation means there is no relationship between the two variables.
+
+Therefore, the relationship between two variables can have a covariance that seems high but only a middling correlation value.
+
+Correlation is considered a standardized measure of the relationship between two variables because it adjusts for the units and scale of the data. By dividing the covariance by the product of the standard deviations of both variables, correlation converts the relationship into a dimensionless value between -1 and 1, making it much easier to compare relationships across different datasets or variables with different units and ranges.
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/dd9cd59c-d254-466f-ae0d-9abe061dd9e5">
+
+<img width="624" alt="image" src="https://github.com/user-attachments/assets/e920ddae-5435-42f5-ab2d-18a5e5a85800">
+
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/0fca8f7e-d05b-45b8-a4d1-33d7ff1cdf97">
+

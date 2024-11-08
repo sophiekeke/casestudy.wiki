@@ -75,3 +75,24 @@ Therefore, the relationship between two variables can have a covariance that see
 <img width="730" alt="image" src="https://github.com/user-attachments/assets/0fca8f7e-d05b-45b8-a4d1-33d7ff1cdf97">
 
 <img width="891" alt="image" src="https://github.com/user-attachments/assets/6fd9da9a-0843-4484-af38-b62952532344">
+
+
+6. What is the difference between the Law of Large Numbers and the Central Limit Theorem?
+The Law of Large Numbers says that a sample mean is an unbiased estimator for the population mean and that the error of that mean decreases as the sample size grows.
+
+The average of your sample is predictive of the average of the entire population, becoming more accurate with a larger sample, while the Central Limit Theorem states that as a sample size n becomes larger, its distribution can be approximated by the normal distribution (it will appear more like a normal Bell Curve).
+
+**Law of Large Numbers (LLN)**
+
+The Law of Large Numbers states that as the sample size increases, the sample mean becomes closer to the population mean. Essentially, with a larger sample, we expect the sample mean to "settle" around the true population mean, reducing the error or variability in the sample mean. This law provides assurance that our sample statistics are reliable estimators of population parameters with enough data.
+
+Key Points of LLN:
+
+    Convergence of the Mean: With a large enough sample size, the sample mean approximates the population mean.
+    Reduced Error with Larger Samples: The error (difference between sample mean and population mean) decreases as sample size grows.
+    No Specific Distribution Assumed: LLN does not require any particular distribution shape (it applies regardless of whether the population distribution is normal, skewed, etc.)
+
+**Central Limit Theorem (CLT)**
+The Central Limit Theorem states that as the sample size nn becomes larger, the distribution of the sample mean (or sum) approaches a normal distribution, regardless of the original distribution of the population. This is crucial for inferential statistics, as it enables us to apply techniques that assume normality (like confidence intervals and hypothesis tests) even when the original data isn't normally distributed.
+
+<img width="767" alt="image" src="https://github.com/user-attachments/assets/0ee928db-3e80-4e6b-a06d-3f446ab67acc">

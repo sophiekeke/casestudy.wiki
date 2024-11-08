@@ -18,15 +18,18 @@ Conceptual questions test your knowledge of probability theory. These are short,
 
 To answer this type of probability question successfully, your answer must be accessible to a layperson.
 
+
 1. How would you explain a probability distribution to a layperson?
 Probability distributions represent random variables and associated probabilities of different outcomes. In essence, a distribution maps the probability of various outcomes.
 
 For example, a distribution of test grades might look similar to a normal distribution, AKA bell curve, with the highest number of students receiving Cs and Bs and a smaller percentage of students failing or receiving a perfect score. In this way, the center of the distribution would be the highest, while outcomes at either end of the scale fall lower and lower.
 
+
 2. What is the difference between the Bernoulli and binomial distribution?
 A Bernoulli distribution models the event of conducting one trial of an experiment with only two possible outcomes, like a coin flip (Heads/Tails) or which team will win the Super Bowl in a given year (49ers/Chargers).
 
 Binomial distribution models the event of conducting n number of trials that have two possible outcomes, like tossing a coin 100 times (Heads/Tails) or asking 50 people if they have visited Hong Kong (Yes/No).
+
 
 
 3. Explain how a probability distribution could not be normal and give an example scenario.
@@ -39,6 +42,7 @@ Sample:
 **Uniform Distribution**: In a uniform distribution, every value within a certain range has the same probability of occurring, so there’s no central peak or clustering around a mean. rolling a fair six-sided die multiple times. Each outcome (1, 2, 3, 4, 5, or 6) is equally likely, meaning the distribution is flat, not bell-shaped.
 
 **Skewed Distribution**: A distribution could also be non-normal if it’s heavily skewed to the left or right. For example, income distribution in many countries is right-skewed, where most people earn near the lower end, with fewer high-income outliers.
+
 
 4. What is Bayes’ Theorem?
 In probability theory and statistics, Bayes’ Theorem refers to the probability of an event based on conditions that exist. Essentially, the theorem allows us to update our beliefs about a random event based on what we know about the event.
@@ -58,6 +62,7 @@ Posterior Probability P(Churn | Inactive for X days)P(Churn | Inactive for X day
 
 ![image](https://github.com/user-attachments/assets/1994bab0-eda0-45a9-aa99-806d28378608)
 Based on this calculation, there’s a 45% probability that a user will churn if they haven’t logged in for 30 days. This is significantly higher than the overall churn rate of 15%, suggesting that a 30-day inactivity period is a strong indicator of potential churn.
+
 
 
 5. What is the difference between covariance and correlation? Provide an example.
@@ -96,6 +101,7 @@ Key Points of LLN:
 The Central Limit Theorem states that as the sample size nn becomes larger, the distribution of the sample mean (or sum) approaches a normal distribution, regardless of the original distribution of the population. This is crucial for inferential statistics, as it enables us to apply techniques that assume normality (like confidence intervals and hypothesis tests) even when the original data isn't normally distributed.
 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/0ee928db-3e80-4e6b-a06d-3f446ab67acc">
+
 
 7. How do Probability Mass Functions and Probability Density Functions differ?
 a probability mass function (sometimes called probability function or frequency function[[1]](https://en.wikipedia.org/wiki/Probability_mass_function#cite_note-1)) is a function that gives the probability that a [discrete random variable](https://en.wikipedia.org/wiki/Discrete_random_variable) is exactly equal to some value

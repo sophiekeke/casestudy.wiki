@@ -47,4 +47,12 @@ For example, if the risk of customer churn increases the longer a user has been 
 
 ![image](https://github.com/user-attachments/assets/81fc2d7d-96fd-45b1-be81-4b47b6383a69)
 
+Customer Churn:
+Prior Probability P(Churn)P(Churn): This could be the general probability of any customer churning, say, 10%.
+
+Likelihood P(Inactive for X days | Churn)P(Inactive for X days | Churn): If we know that customers who are likely to churn have a higher chance of being inactive for a certain period, we can use that information. For example, customers who churn are 70% likely to be inactive for 30+ days.
+
+Evidence P(Inactive for X days)P(Inactive for X days): This is the overall probability of any customer being inactive for 30+ days, regardless of whether they churn or not.
+
+Posterior Probability P(Churn | Inactive for X days)P(Churn | Inactive for X days): Bayes’ Theorem calculates this updated probability, giving us a more accurate likelihood that a customer will churn, given they’ve been inactive for 30 days.
 

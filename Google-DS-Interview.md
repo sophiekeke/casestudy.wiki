@@ -119,3 +119,4 @@ In probability, confidence intervals refer to a range of values that you expect 
 For example, if a presidential popularity poll had a confidence interval of 93%, encompassing a 50%-55% approval, it would be expected that, if you re-polled your sample 100 more times, 93 times the estimate would fall between the upper and lower values of your interval.
 
 Those other seven events would fall outside, which is to say either below 50% or above 55%. More polling would allow you to get closer to the true population average and narrow the interval.
+<img width="682" alt="image" src="https://github.com/user-attachments/assets/2e0d20da-0d79-4da5-b59f-e19958f56b79">

@@ -96,3 +96,11 @@ Key Points of LLN:
 The Central Limit Theorem states that as the sample size nn becomes larger, the distribution of the sample mean (or sum) approaches a normal distribution, regardless of the original distribution of the population. This is crucial for inferential statistics, as it enables us to apply techniques that assume normality (like confidence intervals and hypothesis tests) even when the original data isn't normally distributed.
 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/0ee928db-3e80-4e6b-a06d-3f446ab67acc">
+
+7. How do Probability Mass Functions and Probability Density Functions differ?
+Probability mass functions describe discrete distributions. Using probability mass functions, we can determine the probability of an event to be equal to a target value. In other words, we are sure that an event will always equal x.
+
+Density mass functions describe continuous probability distributions. Using density mass functions, we can determine the probability of an event within a range around the target value, which can be found by calculating the area under the interval curve.
+
+<img width="614" alt="image" src="https://github.com/user-attachments/assets/40688733-4c2a-4e53-a3a8-c0b8e6075266">
+

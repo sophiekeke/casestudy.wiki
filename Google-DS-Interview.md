@@ -28,3 +28,15 @@ A Bernoulli distribution models the event of conducting one trial of an experime
 
 Binomial distribution models the event of conducting n number of trials that have two possible outcomes, like tossing a coin 100 times (Heads/Tails) or asking 50 people if they have visited Hong Kong (Yes/No).
 
+
+3. Explain how a probability distribution could not be normal and give an example scenario.
+A probability distribution is not normal if most of its observations do not cluster around the mean, forming the bell curve. An example of a non-normal probability distribution is a uniform distribution, in which all values are equally likely to occur within a given range.
+
+A random number generator set to produce only the numbers 1-5 would create such a non-normal distribution, as each value would be equally represented in your distribution after several hundred iterations.
+
+
+Sample: 
+**Uniform Distribution**: In a uniform distribution, every value within a certain range has the same probability of occurring, so there’s no central peak or clustering around a mean. rolling a fair six-sided die multiple times. Each outcome (1, 2, 3, 4, 5, or 6) is equally likely, meaning the distribution is flat, not bell-shaped.
+
+**Skewed Distribution**: A distribution could also be non-normal if it’s heavily skewed to the left or right. For example, income distribution in many countries is right-skewed, where most people earn near the lower end, with fewer high-income outliers.
+

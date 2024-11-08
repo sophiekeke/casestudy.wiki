@@ -40,3 +40,11 @@ Sample:
 
 **Skewed Distribution**: A distribution could also be non-normal if it’s heavily skewed to the left or right. For example, income distribution in many countries is right-skewed, where most people earn near the lower end, with fewer high-income outliers.
 
+4. What is Bayes’ Theorem?
+In probability theory and statistics, Bayes’ Theorem refers to the probability of an event based on conditions that exist. Essentially, the theorem allows us to update our beliefs about a random event based on what we know about the event.
+
+For example, if the risk of customer churn increases the longer a user has been inactive, Bayes’ Theorem allows us to more accurately assess the churn risk for users because we can condition the probability of churn to how long the user has been inactive.
+
+![image](https://github.com/user-attachments/assets/81fc2d7d-96fd-45b1-be81-4b47b6383a69)
+
+

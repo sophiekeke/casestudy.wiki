@@ -120,3 +120,8 @@ For example, if a presidential popularity poll had a confidence interval of 93%,
 
 Those other seven events would fall outside, which is to say either below 50% or above 55%. More polling would allow you to get closer to the true population average and narrow the interval.
 <img width="682" alt="image" src="https://github.com/user-attachments/assets/2e0d20da-0d79-4da5-b59f-e19958f56b79">
+
+[9. What is an unbiased estimator? Give an example for a layperson.](https://www.interviewquery.com/questions/unbiased-estimator)
+An unbiased estimator is an accurate statistic that is used to approximate a population parameter. An example would be taking a sample of 10,000 voters in a political poll to estimate the total voting population.
+
+There is no such thing as a perfectly unbiased estimator because this would require you to accurately survey the entire population for your sample, impossible amongst what is often millions of eligible respondents.

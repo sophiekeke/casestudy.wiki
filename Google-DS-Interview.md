@@ -98,9 +98,11 @@ The Central Limit Theorem states that as the sample size nn becomes larger, the 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/0ee928db-3e80-4e6b-a06d-3f446ab67acc">
 
 7. How do Probability Mass Functions and Probability Density Functions differ?
-Probability mass functions describe discrete distributions. Using probability mass functions, we can determine the probability of an event to be equal to a target value. In other words, we are sure that an event will always equal x.
+a probability mass function (sometimes called probability function or frequency function[[1]](https://en.wikipedia.org/wiki/Probability_mass_function#cite_note-1)) is a function that gives the probability that a [discrete random variable](https://en.wikipedia.org/wiki/Discrete_random_variable) is exactly equal to some value
+Sometimes it is also known as the discrete probability density function. The probability mass function is often the primary means of defining a [discrete probability distribution](https://en.wikipedia.org/wiki/Discrete_probability_distribution), and such functions exist for either [scalar](https://en.wikipedia.org/wiki/Scalar_variable) or [multivariate random variables](https://en.wikipedia.org/wiki/Multivariate_random_variable) whose [domain](https://en.wikipedia.org/wiki/Domain_of_a_function) is discrete.
 
-Density mass functions describe continuous probability distributions. Using density mass functions, we can determine the probability of an event within a range around the target value, which can be found by calculating the area under the interval curve.
+A probability mass function differs from a [probability density function](https://en.wikipedia.org/wiki/Probability_density_function) (PDF) in that the latter is associated with continuous rather than discrete random variables. A PDF must be [integrated](https://en.wikipedia.org/wiki/Integration_(mathematics)) over an interval to yield a probability.[[3]](https://en.wikipedia.org/wiki/Probability_mass_function#cite_note-:0-3)
 
+The value of the random variable having the largest probability mass is called the [mode](https://en.wikipedia.org/wiki/Mode_(statistics)).
 <img width="614" alt="image" src="https://github.com/user-attachments/assets/40688733-4c2a-4e53-a3a8-c0b8e6075266">
 

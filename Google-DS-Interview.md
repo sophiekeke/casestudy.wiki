@@ -67,7 +67,7 @@ Note: A zero value for correlation means there is no relationship between the tw
 
 Therefore, the relationship between two variables can have a covariance that seems high but only a middling correlation value.
 
-Correlation is considered a standardized measure of the relationship between two variables because it adjusts for the units and scale of the data. By dividing the covariance by the product of the standard deviations of both variables, correlation converts the relationship into a dimensionless value between -1 and 1, making it much easier to compare relationships across different datasets or variables with different units and ranges.
+**Correlation is considered a standardized measure of the relationship between two variables because it adjusts for the units and scale of the data. By dividing the covariance by the product of the standard deviations of both variables, correlation converts the relationship into a dimensionless value between -1 and 1,** making it much easier to compare relationships across different datasets or variables with different units and ranges.
 <img width="791" alt="image" src="https://github.com/user-attachments/assets/dd9cd59c-d254-466f-ae0d-9abe061dd9e5">
 
 <img width="624" alt="image" src="https://github.com/user-attachments/assets/e920ddae-5435-42f5-ab2d-18a5e5a85800">

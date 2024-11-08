@@ -56,3 +56,6 @@ Evidence P(Inactive for X days)P(Inactive for X days): This is the overall proba
 
 Posterior Probability P(Churn | Inactive for X days)P(Churn | Inactive for X days): Bayes’ Theorem calculates this updated probability, giving us a more accurate likelihood that a customer will churn, given they’ve been inactive for 30 days.
 
+![image](https://github.com/user-attachments/assets/1994bab0-eda0-45a9-aa99-806d28378608)
+Based on this calculation, there’s a 45% probability that a user will churn if they haven’t logged in for 30 days. This is significantly higher than the overall churn rate of 15%, suggesting that a 30-day inactivity period is a strong indicator of potential churn.
+

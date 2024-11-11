@@ -98,7 +98,7 @@ Key Points of LLN:
     No Specific Distribution Assumed: LLN does not require any particular distribution shape (it applies regardless of whether the population distribution is normal, skewed, etc.)
 
 **Central Limit Theorem (CLT)**
-The Central Limit Theorem states that as the sample size nn becomes larger, the distribution of the sample mean (or sum) approaches a normal distribution, regardless of the original distribution of the population. This is crucial for inferential statistics, as it enables us to apply techniques that assume normality (like confidence intervals and hypothesis tests) even when the original data isn't normally distributed.
+The Central Limit Theorem states that as the sample size n becomes larger, the distribution of the sample mean (or sum) approaches a normal distribution, regardless of the original distribution of the population. This is crucial for inferential statistics, as it enables us to apply techniques that assume normality (like confidence intervals and hypothesis tests) even when the original data isn't normally distributed.
 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/0ee928db-3e80-4e6b-a06d-3f446ab67acc">
 

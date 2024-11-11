@@ -125,3 +125,32 @@ Those other seven events would fall outside, which is to say either below 50% or
 An unbiased estimator is an accurate statistic that is used to approximate a population parameter. An example would be taking a sample of 10,000 voters in a political poll to estimate the total voting population.
 
 There is no such thing as a perfectly unbiased estimator because this would require you to accurately survey the entire population for your sample, impossible amongst what is often millions of eligible respondents.
+
+[10. Say you flip a coin 10 times. It comes up tails 8 times and heads twice. Is this a fair coin?](https://www.interviewquery.com/questions/fair-coin)
+To determine if a coin that lands on tails 8 times out of 10 flips is fair, we use the binomial distribution, which models the probability of outcomes in experiments with two possible results (heads or tails). For a fair coin, the probability of getting exactly 2 heads (and 8 tails) out of 10 flips is quite low, suggesting that the coin might not be fair.
+
+Checking with a different bias, such as a 40% chance of heads, shows a higher probability for this outcome, indicating the coin could be biased towards tails. Advanced statistical methods can further analyze the coin’s fairness.
+
+[11. What is the Martingale strategy, and how might it be used in online advertising?](https://www.interviewquery.com/questions/martingale-strategy)
+Martingale strategy is a gambling concept that involves doubling one’s bet after each loss with the intention of recovering previous losses and making a profit.
+
+This can be adapted and applied in scenarios involving sequential decision-making or hypothesis testing. One potential application is in the field of online advertising, where advertisers may use a Martingale-like approach to adjust bidding strategies for ad placements based on past performance.
+
+Events Probability Interview Questions
+The main object of study in probability is events. An event is simply an outcome of some experiment, such as flipping a coin. Questions on events typically focus on games of chance and ask you to determine the probability of an event occurring.
+
+These probability interview questions deal with independent and dependent events:
+
+12. What is the difference between independent and dependent events in probability? Provide an example for each.
+Independent events do not affect the outcome of another event, while dependent events do affect the other’s outcomes.
+
+For example, if you were asked to toss a coin 100 times, a coin flip would be an independent event because the probability of each successive flip would remain 50-50. Getting heads on the first flip does not influence your chances of either a heads or tails on the second. Drawing a card from a deck (without replacement) would be a dependent event, because with each draw the deck gets smaller, affecting the outcome of each successive draw.
+
+13. A co-worker tells you he has two children, and that at least one is a boy. What is the probability that the co-worker has two boys? (Assume sex is assigned by the hospital at birth).
+First, start by listing the possibilities. There are four possible outcomes for this family:
+
+The first and second are boys (BB).
+First is a boy, and second is a girl (BG).
+First is a girl, and second is a boy (GB).
+The first and second are girls (GG).
+We can rule out No. 4 since we know at least one of the children is already a boy. Out of the three remaining, only 1 is right. Therefore, the probability is ⅓.

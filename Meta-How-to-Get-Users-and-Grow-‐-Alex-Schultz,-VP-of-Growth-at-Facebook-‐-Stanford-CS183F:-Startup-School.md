@@ -46,3 +46,4 @@ Source: Medium Article on Retention Importance
 
 <img width="460" alt="image" src="https://github.com/user-attachments/assets/e601f37e-43f0-4509-805b-020959ec80f3" />
 
+<img width="957" alt="image" src="https://github.com/user-attachments/assets/b08f6103-0871-46de-ab0f-2516dc16b0e3" />

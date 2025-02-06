@@ -1,3 +1,4 @@
+https://www.youtube.com/watch?v=URiIsrdplbo&t=3s
 
 Growth Strategies and Metrics
 Key Formulas and Concepts

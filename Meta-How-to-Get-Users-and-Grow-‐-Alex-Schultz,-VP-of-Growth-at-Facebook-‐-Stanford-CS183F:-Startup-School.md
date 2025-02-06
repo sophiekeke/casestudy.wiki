@@ -59,4 +59,13 @@ Source: Medium Article on Retention Importance
   - AB tests  
 
 - **Make decisions faster**  
-  - Data wins arguments  
+  - Data wins arguments 
+
+
+# First 100 Users
+
+- **It isn’t scalable**  
+  - Friends & make them pay  
+  - Research and reach out  
+  - Social media & PR  
+  - Buy ads   

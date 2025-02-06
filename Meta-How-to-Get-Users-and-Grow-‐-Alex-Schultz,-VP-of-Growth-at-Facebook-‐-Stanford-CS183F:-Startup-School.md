@@ -69,3 +69,14 @@ Source: Medium Article on Retention Importance
   - Research and reach out  
   - Social media & PR  
   - Buy ads   
+
+
+
+# 2. Targeting
+
+- **Behavioral is the most important**  
+  - Trigger-based is the most important within that  
+
+- **Demographic is typical but much less important**  
+
+- **Keyword ID and UID can be dealt with the same way**  

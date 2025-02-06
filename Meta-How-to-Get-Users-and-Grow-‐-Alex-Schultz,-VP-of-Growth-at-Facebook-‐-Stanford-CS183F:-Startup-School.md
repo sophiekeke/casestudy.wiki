@@ -49,12 +49,14 @@ Source: Medium Article on Retention Importance
 <img width="957" alt="image" src="https://github.com/user-attachments/assets/b08f6103-0871-46de-ab0f-2516dc16b0e3" />
 
 
-Using data to make decisions
+# Using Data to Make Decisions
 
-Gain empathy
-Predict the future
-  Future is here not evenly distributed
-  Retention curves
-  AB tests
-Make decisions faster
-  Data wins arguments
+- **Gain empathy**  
+
+- **Predict the future**  
+  - Future is here not evenly distributed  
+  - Retention curves  
+  - AB tests  
+
+- **Make decisions faster**  
+  - Data wins arguments  
